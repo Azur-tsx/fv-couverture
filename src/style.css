@@ -1097,6 +1097,33 @@ main:focus {
     margin-left: 1rem;
 }
 
+.footer__social {
+    display: flex;
+    gap: .75rem;
+    margin-top: .5rem;
+}
+
+.footer__social a {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: var(--radius-pill);
+    color: #fff;
+    transition: background-color .2s, border-color .2s;
+}
+
+.footer__social a:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-color: #fff;
+}
+
+.footer__social svg {
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
 #footer hr {
     border: none;
     border-top: 1px solid rgba(255, 255, 255, 0.2);
