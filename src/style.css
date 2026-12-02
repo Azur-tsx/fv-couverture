@@ -1671,7 +1671,8 @@ main:focus {
 
 .about__profile {
     display: flex;
-    gap: 2rem;
+    align-items: center;
+    gap: 2.5rem;
 }
 
 .about__profile .about__img {
@@ -1688,6 +1689,7 @@ main:focus {
     justify-content: center;
     padding: 2.5rem;
     background-color: var(--dark-band);
+    border: 1px solid var(--border);
 }
 
 .about__mark {
